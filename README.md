@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Yabets 👋
 
-<!--
-**yabetsberh/yabetsberh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Electrical and Computer Engineering Graduate
+🤖 Aspiring AI / Machine Learning Engineer  
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- Python
+- Git & GitHub
+- Learning Machine Learning (scikit-learn)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+- MDM Platform (backend-focused project)
+
+## 📌 Current Focus
+- Building AI/ML portfolio projects
+- Contributing to open-source
